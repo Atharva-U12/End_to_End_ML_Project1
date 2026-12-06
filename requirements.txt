@@ -1,0 +1,15 @@
+pandas==2.3.3 
+numpy==2.3.5 
+scikit-learn==1.9.1 
+joblib==1.5.2 
+matplotlib==3.10.7 
+mlflow==3.17.1 
+dvc==3.67.1 
+evidently==0.7.23 
+fastapi==0.146.0 
+uvicorn==0.54.0 
+pydantic==2.14.1 
+httpx2==2.14.0 
+PyYAML==6.0.3 
+python-box==7.4.1 
+ensure==1.0.4
