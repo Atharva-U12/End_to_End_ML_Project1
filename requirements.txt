@@ -13,3 +13,5 @@ httpx2==2.14.0
 PyYAML==6.0.3 
 python-box==7.4.1 
 ensure==1.0.4
+setuptools
+#-e .
